@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700;800;900&display=swap');
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  overflow-x: hidden;
+}
+
+.dark body {
+  background:
+    radial-gradient(circle at top, rgba(212, 161, 58, 0.12), transparent 30%),
+    linear-gradient(180deg, #0b1220 0%, #09111d 45%, #05070d 100%);
+  color: #e5e7eb;
+}
+
+.light body {
+  background:
+    radial-gradient(circle at top, rgba(212, 161, 58, 0.10), transparent 30%),
+    linear-gradient(180deg, #f7f4ee 0%, #efe8dc 45%, #e7dfcf 100%);
+  color: #111827;
+}
+
+.lux-card {
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(212, 161, 58, 0.18);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(18px);
+}
+
+.light .lux-card {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(158, 122, 39, 0.14);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.08);
+}
+
+.gold-text {
+  background: linear-gradient(90deg, #f3d58a 0%, #d4a13a 45%, #a87920 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.soft-glow {
+  box-shadow: 0 0 0 1px rgba(212, 161, 58, 0.2), 0 0 55px rgba(212, 161, 58, 0.14);
+}
